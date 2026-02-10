@@ -1,0 +1,118 @@
+(ExpressProject "rezonit_10"
+  (ProjectVersion "19981106")
+  (SoftwareVersion "17.4-2019 S012 (3898062)  [10/18/2020]-[05/17/21]")
+  (ProjectType "PCB")
+  (Folder "Design Resources"
+    (Folder "Library")
+    ("Allegro Netlist Directory" "brd_001")
+    (DOCKED "TRUE")
+    (DOCKING_POSITION "59420")
+    (NoModify)
+    (File ".\rezonit_10.dsn"
+      (Type "Schematic Design"))
+    (BuildFileAddedOrDeleted "x")
+    (CompileFileAddedOrDeleted "x")
+    (Display_Online_DRC_Results "FALSE")
+    ("Allegro Netlist Output Board File" ".\brd_001\rezonit_10_001.brd")
+    (Netlist_TAB "0")
+    ("Create Allegro Netlist" "TRUE")
+    ("View Allegro Netlist Files" "FALSE")
+    ("Allegro Netlist Create DCF File" "FALSE")
+    ("Update Allegro Board" "FALSE")
+    ("Allegro Netlist Remove Etch" "FALSE")
+    ("Allegro Netlist Place Changed Component" "ALWAYS_REPLACE")
+    ("Allegro Netlist Open Board in Allegro" "ALLEGRO")
+    ("Allegro Setup Backup Versions" "3")
+    ("Allegro Setup Ignore Constraints" "FALSE")
+    ("Allegro Setup Part Type Length" "255")
+    ("Allegro Netlist Combine Property String" "PCB Footprint")
+    ("Allegro Netlist Ignore Fixed Property" "FALSE")
+    ("Allegro Netlist User Defined Property" "FALSE")
+    ("Allegro Netlist Input Board File"
+       "w:\21h_libs174\brd\rezonit_10\brd_001\rezonit_10_001_.brd"))
+  (Folder "Layout"
+    (File ".\brd_001\rezonit_10_001.brd"
+      (Type "Board File")
+      (OutputBoard ".\brd_001\rezonit_10_001.brd")
+      (InputBoard ".\brd_001\rezonit_10_001_.brd")
+      (NetListPath ".\brd_001")
+      (ActiveBoard "1")))
+  (Folder "Outputs"
+    (File ".\brd_001\pstxnet.dat"
+      (Type "Report")
+      (DisplayName "pstxnet.dat"))
+    (File ".\brd_001\pstxprt.dat"
+      (Type "Report")
+      (DisplayName "pstxprt.dat"))
+    (File ".\brd_001\pstchip.dat"
+      (Type "Report")
+      (DisplayName "pstchip.dat")))
+  (Folder "Referenced Projects")
+  (Folder "PSpice Resources"
+    (Folder "Simulation Profiles")
+    (Folder "Model Libraries"
+      (Sort User))
+    (Folder "Stimulus Files"
+      (Sort User))
+    (Folder "Include Files"
+      (Sort User)))
+  (Folder "Logs"
+    (File ".\brd_001\netlist.log"
+      (Type "Log File")
+      (LogFile "w:\21h_libs174\brd\rezonit_10\brd_001\netlist.log"))
+    (File ".\brd_001\netrev.lst"
+      (Type "Log File")
+      (LogFile "w:\21h_libs174\brd\rezonit_10\brd_001\netrev.lst"))
+    (File ".\brd_001\eco.txt"
+      (Type "Log File")
+      (LogFile "w:\21h_libs174\brd\rezonit_10\brd_001\eco.txt")))
+  (PartMRUSelector
+    (STM32L471VET
+      (FullPartName "STM32L471VET-6.Normal")
+      (LibraryName "W:\21h_libs174\olb\stm__mcu.olb")
+      (DeviceIndex "5"))
+    (PWR
+      (LibraryName "W:\21h_libs174\olb\__symbol.olb")
+      (DeviceIndex "0"))
+    (GND
+      (LibraryName "W:\21h_libs174\olb\__symbol.olb")
+      (DeviceIndex "0"))
+    (STM32L471QEI
+      (FullPartName "STM32L471QEI-8.Normal")
+      (LibraryName "W:\21h_libs174\olb\stm__mcu.olb")
+      (DeviceIndex "7"))
+    (CDCLVD1204
+      (FullPartName "CDCLVD1204.Normal")
+      (LibraryName "W:\21h_libs174\olb\ti__clock.olb")
+      (DeviceIndex "0")))
+  (MPSSessionName "andre")
+  (LastUsedLibraryBrowseDirectory "W:\21h_libs174\olb")
+  (ISPCBBASICLICENSE "false")
+  (GlobalState
+    (FileView
+      (Path "Design Resources")
+      (Path "Design Resources" "W:\21h_libs174\brd\rezonit_10\rezonit_10.dsn")
+      (Path "Design Resources" "W:\21h_libs174\brd\rezonit_10\rezonit_10.dsn"
+         "SCHEMATIC1")
+      (Path "Design Resources" "W:\21h_libs174\brd\rezonit_10\rezonit_10.dsn"
+         "Design Cache")
+      (Path "Layout")
+      (Path "Outputs")
+      (Path "Logs")
+      (Select "Design Resources" "W:\21h_libs174\brd\rezonit_10\rezonit_10.dsn"))
+    (HierarchyView)
+    (Doc
+      (Type "COrCapturePMDoc")
+      (Frame
+        (Placement "44 0 1 -1 -1 -1 -1 0 298 0 1271"))
+      (Tab 0))
+    (Doc
+      (Type "COrSchematicDoc")
+      (Frame
+        (Placement "44 0 1 -1 -1 5 24 5 1904 24 1289")
+        (Scroll "0 12")
+        (Zoom "170")
+        (Occurrence "/"))
+      (Path "W:\21h_libs174\brd\rezonit_10\rezonit_10.dsn")
+      (Schematic "SCHEMATIC1")
+      (Page "PAGE1"))))

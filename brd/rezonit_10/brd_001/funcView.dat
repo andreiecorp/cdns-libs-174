@@ -1,0 +1,10 @@
+A!FUNC_LOGICAL_PATH!COMP_DEVICE_TYPE!REFDES!FUNC_PRIM_FILE!COMP_PARENT_PPT!COMP_PARENT_PPT_PART!COMP_PARENT_PART_TYPE!FUNC_SCH_SIZE!FUNC_HAS_FIXED_SIZE!FUNC_DES!FUNC_GROUP!FUNC_ROOM!FUNC_CDS_FSP_UID!FUNC_NO_SWAP_PIN!FUNC_HARD_LOCATION!FUNC_NO_SWAP_GATE_EXT!FUNC_CDS_FSP_MAPPED_CELL!FUNC_CDS_FSP_FPGA_SYMBOL!FUNC_CDS_FSP_TERM_TYPE!FUNC_CDS_FSP_TERM_NAME!FUNC_ROOM!FUNC_GROUP!FUNC_CDS_FSP_TERM_INDEX!FUNC_CDS_FSP_INSTANCE_ID!FUNC_NO_SWAP_GATE!FUNC_NO_XNET_CONNECTION!FUNC_CDS_FSP_IS_FPGA!
+J!w:/21h_libs174/brd/rezonit_10/brd_001/rezonit_10_001.brd!Mon May 17 13:48:31 2021!-200.0000!-200.0000!800.0000!800.0000!0.0001!millimeters!REZONIT_10!64.792126 mil!10!OUT OF DATE!
+S!@rezonit_10.schematic1(sch_1):ins161@\stm__mcu\.\stm32l471qei-1.normal\(chips)!STM32L471QEI_STM__UFBGA132_STM32L471QEI_STM32L471QEI6!U2!.\chipsView.dat!!!!!!F2!!!!!!!!!!!!!!!!!!
+S!@rezonit_10.schematic1(sch_1):ins270@\stm__mcu\.\stm32l471qei-2.normal\(chips)!STM32L471QEI_STM__UFBGA132_STM32L471QEI_STM32L471QEI6!U2!.\chipsView.dat!!!!!!TF-7!!!!!!!!!!!!!!!!!!
+S!@rezonit_10.schematic1(sch_1):ins345@\stm__mcu\.\stm32l471qei-3.normal\(chips)!STM32L471QEI_STM__UFBGA132_STM32L471QEI_STM32L471QEI6!U2!.\chipsView.dat!!!!!!TF-6!!!!!!!!!!!!!!!!!!
+S!@rezonit_10.schematic1(sch_1):ins420@\stm__mcu\.\stm32l471qei-4.normal\(chips)!STM32L471QEI_STM__UFBGA132_STM32L471QEI_STM32L471QEI6!U2!.\chipsView.dat!!!!!!TF-5!!!!!!!!!!!!!!!!!!
+S!@rezonit_10.schematic1(sch_1):ins495@\stm__mcu\.\stm32l471qei-5.normal\(chips)!STM32L471QEI_STM__UFBGA132_STM32L471QEI_STM32L471QEI6!U2!.\chipsView.dat!!!!!!TF-4!!!!!!!!!!!!!!!!!!
+S!@rezonit_10.schematic1(sch_1):ins570@\stm__mcu\.\stm32l471qei-6.normal\(chips)!STM32L471QEI_STM__UFBGA132_STM32L471QEI_STM32L471QEI6!U2!.\chipsView.dat!!!!!!F1!!!!!!!!!!!!!!!!!!
+S!@rezonit_10.schematic1(sch_1):ins635@\stm__mcu\.\stm32l471qei-7.normal\(chips)!STM32L471QEI_STM__UFBGA132_STM32L471QEI_STM32L471QEI6!U2!.\chipsView.dat!!!!!!F0!!!!!!!!!!!!!!!!!!
+S!@rezonit_10.schematic1(sch_1):ins700@\stm__mcu\.\stm32l471qei-8.normal\(chips)!STM32L471QEI_STM__UFBGA132_STM32L471QEI_STM32L471QEI6!U2!.\chipsView.dat!!!!!!TF-1!!!!!!!!!!!!!!!!!!

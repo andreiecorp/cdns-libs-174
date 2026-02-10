@@ -1,0 +1,55 @@
+FILE_TYPE = EXPANDEDPARTLIST;
+{ Using PSTWRITER 17.4.0 d001May-17-2021 at 13:48:48 }
+DIRECTIVES
+ PST_VERSION='PST_HDL_CENTRIC_VERSION_0';
+ ROOT_DRAWING='REZONIT_10';
+ POST_TIME='Oct 18 2020 01:37:31';
+ SOURCE_TOOL='CAPTURE_WRITER';
+END_DIRECTIVES;
+
+PART_NAME
+ U3 'STM32L471VET_STM__LQFP100_STM32L471VET_STM32L471VET6TR':;
+
+SECTION_NUMBER 1
+ '@REZONIT_10.SCHEMATIC1(SCH_1):INS1161@STM__MCU.STM32L471VET-1.NORMAL(CHIPS)':
+ C_PATH='@rezonit_10.schematic1(sch_1):ins1161@\stm__mcu\.\stm32l471vet-1.normal\(chips)',
+ P_PATH='@rezonit_10.schematic1(sch_1):page1_ins1161@\stm__mcu\.\stm32l471vet-1.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ SECTION='-1';
+
+SECTION_NUMBER 2
+ '@REZONIT_10.SCHEMATIC1(SCH_1):INS1262@STM__MCU.STM32L471VET-2.NORMAL(CHIPS)':
+ C_PATH='@rezonit_10.schematic1(sch_1):ins1262@\stm__mcu\.\stm32l471vet-2.normal\(chips)',
+ P_PATH='@rezonit_10.schematic1(sch_1):page1_ins1262@\stm__mcu\.\stm32l471vet-2.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ SECTION='-2';
+
+SECTION_NUMBER 3
+ '@REZONIT_10.SCHEMATIC1(SCH_1):INS1343@STM__MCU.STM32L471VET-3.NORMAL(CHIPS)':
+ C_PATH='@rezonit_10.schematic1(sch_1):ins1343@\stm__mcu\.\stm32l471vet-3.normal\(chips)',
+ P_PATH='@rezonit_10.schematic1(sch_1):page1_ins1343@\stm__mcu\.\stm32l471vet-3.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ SECTION='-3';
+
+SECTION_NUMBER 4
+ '@REZONIT_10.SCHEMATIC1(SCH_1):INS1424@STM__MCU.STM32L471VET-4.NORMAL(CHIPS)':
+ C_PATH='@rezonit_10.schematic1(sch_1):ins1424@\stm__mcu\.\stm32l471vet-4.normal\(chips)',
+ P_PATH='@rezonit_10.schematic1(sch_1):page1_ins1424@\stm__mcu\.\stm32l471vet-4.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ SECTION='-4';
+
+SECTION_NUMBER 5
+ '@REZONIT_10.SCHEMATIC1(SCH_1):INS1505@STM__MCU.STM32L471VET-5.NORMAL(CHIPS)':
+ C_PATH='@rezonit_10.schematic1(sch_1):ins1505@\stm__mcu\.\stm32l471vet-5.normal\(chips)',
+ P_PATH='@rezonit_10.schematic1(sch_1):page1_ins1505@\stm__mcu\.\stm32l471vet-5.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ SECTION='-5';
+
+SECTION_NUMBER 6
+ '@REZONIT_10.SCHEMATIC1(SCH_1):INS1586@STM__MCU.STM32L471VET-6.NORMAL(CHIPS)':
+ C_PATH='@rezonit_10.schematic1(sch_1):ins1586@\stm__mcu\.\stm32l471vet-6.normal\(chips)',
+ P_PATH='@rezonit_10.schematic1(sch_1):page1_ins1586@\stm__mcu\.\stm32l471vet-6.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ SECTION='-6';
+
+END.

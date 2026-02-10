@@ -1,0 +1,8 @@
+_*
+autosave.*
+
+*.log
+*.*,*
+
+*.dbk
+*.obk

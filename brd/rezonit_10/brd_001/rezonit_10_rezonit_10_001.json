@@ -1,0 +1,283 @@
+{
+	"Gate Swap" : [],
+	"Ref Des" : [],
+	"Pin Swap" : [],
+	"Component Property" : [],
+	"Net Property" : [
+		{
+			"Name" : "NET.TP",
+			"C_PATH" : "@rezonit_10.schematic1(sch_1):\\net.tp\\",
+			"PropName" : "DIFFERENTIAL_PAIR",
+			"Logical" : null,
+			"Physical" : "DP.NET.T"
+		},
+		{
+			"Name" : "NET.TN",
+			"C_PATH" : "@rezonit_10.schematic1(sch_1):\\net.tn\\",
+			"PropName" : "DIFFERENTIAL_PAIR",
+			"Logical" : null,
+			"Physical" : "DP.NET.T"
+		},
+		{
+			"Name" : "DPX_P",
+			"C_PATH" : "@rezonit_10.schematic1(sch_1):dpx_p",
+			"PropName" : "DIFFERENTIAL_PAIR",
+			"Logical" : null,
+			"Physical" : "DPX_"
+		},
+		{
+			"Name" : "DPX_N",
+			"C_PATH" : "@rezonit_10.schematic1(sch_1):dpx_n",
+			"PropName" : "DIFFERENTIAL_PAIR",
+			"Logical" : null,
+			"Physical" : "DPX_"
+		}
+	],
+	"Pin Property" : [],
+	"Component" : [
+		{
+			"Name" : "U2",
+			"C_PATH" : "@rezonit_10.schematic1(sch_1):ins161@\\stm__mcu\\.\\stm32l471qei-1.normal\\(chips)",
+			"Logical" : null,
+			"Physical" : "U2"
+		},
+		{
+			"Name" : "U2",
+			"C_PATH" : "@rezonit_10.schematic1(sch_1):ins270@\\stm__mcu\\.\\stm32l471qei-2.normal\\(chips)",
+			"Logical" : null,
+			"Physical" : "U2"
+		},
+		{
+			"Name" : "U2",
+			"C_PATH" : "@rezonit_10.schematic1(sch_1):ins345@\\stm__mcu\\.\\stm32l471qei-3.normal\\(chips)",
+			"Logical" : null,
+			"Physical" : "U2"
+		},
+		{
+			"Name" : "U2",
+			"C_PATH" : "@rezonit_10.schematic1(sch_1):ins420@\\stm__mcu\\.\\stm32l471qei-4.normal\\(chips)",
+			"Logical" : null,
+			"Physical" : "U2"
+		},
+		{
+			"Name" : "U2",
+			"C_PATH" : "@rezonit_10.schematic1(sch_1):ins495@\\stm__mcu\\.\\stm32l471qei-5.normal\\(chips)",
+			"Logical" : null,
+			"Physical" : "U2"
+		},
+		{
+			"Name" : "U2",
+			"C_PATH" : "@rezonit_10.schematic1(sch_1):ins570@\\stm__mcu\\.\\stm32l471qei-6.normal\\(chips)",
+			"Logical" : null,
+			"Physical" : "U2"
+		},
+		{
+			"Name" : "U2",
+			"C_PATH" : "@rezonit_10.schematic1(sch_1):ins635@\\stm__mcu\\.\\stm32l471qei-7.normal\\(chips)",
+			"Logical" : null,
+			"Physical" : "U2"
+		},
+		{
+			"Name" : "U2",
+			"C_PATH" : "@rezonit_10.schematic1(sch_1):ins700@\\stm__mcu\\.\\stm32l471qei-8.normal\\(chips)",
+			"Logical" : null,
+			"Physical" : "U2"
+		},
+		{
+			"Name" : "U3",
+			"C_PATH" : "@rezonit_10.schematic1(sch_1):ins1161@\\stm__mcu\\.\\stm32l471vet-1.normal\\(chips)",
+			"Logical" : "U3",
+			"Physical" : null
+		},
+		{
+			"Name" : "U3",
+			"C_PATH" : "@rezonit_10.schematic1(sch_1):ins1262@\\stm__mcu\\.\\stm32l471vet-2.normal\\(chips)",
+			"Logical" : "U3",
+			"Physical" : null
+		},
+		{
+			"Name" : "U3",
+			"C_PATH" : "@rezonit_10.schematic1(sch_1):ins1343@\\stm__mcu\\.\\stm32l471vet-3.normal\\(chips)",
+			"Logical" : "U3",
+			"Physical" : null
+		},
+		{
+			"Name" : "U3",
+			"C_PATH" : "@rezonit_10.schematic1(sch_1):ins1424@\\stm__mcu\\.\\stm32l471vet-4.normal\\(chips)",
+			"Logical" : "U3",
+			"Physical" : null
+		},
+		{
+			"Name" : "U3",
+			"C_PATH" : "@rezonit_10.schematic1(sch_1):ins1505@\\stm__mcu\\.\\stm32l471vet-5.normal\\(chips)",
+			"Logical" : "U3",
+			"Physical" : null
+		},
+		{
+			"Name" : "U3",
+			"C_PATH" : "@rezonit_10.schematic1(sch_1):ins1586@\\stm__mcu\\.\\stm32l471vet-6.normal\\(chips)",
+			"Logical" : "U3",
+			"Physical" : null
+		}
+	],
+	"Net" : [
+		{
+			"Name" : "VDDIO2",
+			"C_PATH" : "@rezonit_10.schematic1(sch_1):vddio2",
+			"Logical" : null,
+			"Physical" : "VDDIO2"
+		}
+	],
+	"Connection" : [
+		{
+			"Name" : "U3.22",
+			"C_PATH" : "@rezonit_10.schematic1(sch_1):ins1161@\\stm__mcu\\.\\stm32l471vet-1.normal\\(chips):VDDA",
+			"Logical" : "VDDA",
+			"Physical" : null
+		},
+		{
+			"Name" : "U3.99",
+			"C_PATH" : "@rezonit_10.schematic1(sch_1):ins1161@\\stm__mcu\\.\\stm32l471vet-1.normal\\(chips):\\vss#99\\",
+			"Logical" : "GND",
+			"Physical" : null
+		},
+		{
+			"Name" : "U3.74",
+			"C_PATH" : "@rezonit_10.schematic1(sch_1):ins1161@\\stm__mcu\\.\\stm32l471vet-1.normal\\(chips):\\vss#74\\",
+			"Logical" : "GND",
+			"Physical" : null
+		},
+		{
+			"Name" : "U3.27",
+			"C_PATH" : "@rezonit_10.schematic1(sch_1):ins1161@\\stm__mcu\\.\\stm32l471vet-1.normal\\(chips):\\vss#27\\",
+			"Logical" : "GND",
+			"Physical" : null
+		},
+		{
+			"Name" : "U3.49",
+			"C_PATH" : "@rezonit_10.schematic1(sch_1):ins1161@\\stm__mcu\\.\\stm32l471vet-1.normal\\(chips):\\vss#49\\",
+			"Logical" : "GND",
+			"Physical" : null
+		},
+		{
+			"Name" : "U3.20",
+			"C_PATH" : "@rezonit_10.schematic1(sch_1):ins1161@\\stm__mcu\\.\\stm32l471vet-1.normal\\(chips):VREFMINUS",
+			"Logical" : "GND",
+			"Physical" : null
+		},
+		{
+			"Name" : "U3.19",
+			"C_PATH" : "@rezonit_10.schematic1(sch_1):ins1161@\\stm__mcu\\.\\stm32l471vet-1.normal\\(chips):VSSA",
+			"Logical" : "GND",
+			"Physical" : null
+		},
+		{
+			"Name" : "U3.10",
+			"C_PATH" : "@rezonit_10.schematic1(sch_1):ins1161@\\stm__mcu\\.\\stm32l471vet-1.normal\\(chips):\\vss#10\\",
+			"Logical" : "GND",
+			"Physical" : null
+		},
+		{
+			"Name" : "U3.6",
+			"C_PATH" : "@rezonit_10.schematic1(sch_1):ins1161@\\stm__mcu\\.\\stm32l471vet-1.normal\\(chips):VBAT",
+			"Logical" : "PWR_P3V3",
+			"Physical" : null
+		},
+		{
+			"Name" : "U3.28",
+			"C_PATH" : "@rezonit_10.schematic1(sch_1):ins1161@\\stm__mcu\\.\\stm32l471vet-1.normal\\(chips):\\vdd#28\\",
+			"Logical" : "PWR_P3V3",
+			"Physical" : null
+		},
+		{
+			"Name" : "U3.50",
+			"C_PATH" : "@rezonit_10.schematic1(sch_1):ins1161@\\stm__mcu\\.\\stm32l471vet-1.normal\\(chips):\\vdd#50\\",
+			"Logical" : "PWR_P3V3",
+			"Physical" : null
+		},
+		{
+			"Name" : "U3.11",
+			"C_PATH" : "@rezonit_10.schematic1(sch_1):ins1161@\\stm__mcu\\.\\stm32l471vet-1.normal\\(chips):\\vdd#11\\",
+			"Logical" : "PWR_P3V3",
+			"Physical" : null
+		},
+		{
+			"Name" : "U3.75",
+			"C_PATH" : "@rezonit_10.schematic1(sch_1):ins1161@\\stm__mcu\\.\\stm32l471vet-1.normal\\(chips):\\vdd#75\\",
+			"Logical" : "PWR_P3V3",
+			"Physical" : null
+		},
+		{
+			"Name" : "U3.100",
+			"C_PATH" : "@rezonit_10.schematic1(sch_1):ins1161@\\stm__mcu\\.\\stm32l471vet-1.normal\\(chips):\\vdd#100\\",
+			"Logical" : "PWR_P3V3",
+			"Physical" : null
+		},
+		{
+			"Name" : "U3.73",
+			"C_PATH" : "@rezonit_10.schematic1(sch_1):ins1161@\\stm__mcu\\.\\stm32l471vet-1.normal\\(chips):\\vdd\/vddusb\\",
+			"Logical" : "PWR_P3V3",
+			"Physical" : null
+		},
+		{
+			"Name" : "U3.21",
+			"C_PATH" : "@rezonit_10.schematic1(sch_1):ins1161@\\stm__mcu\\.\\stm32l471vet-1.normal\\(chips):VREFPLUS",
+			"Logical" : "NETP",
+			"Physical" : null
+		},
+		{
+			"Name" : "U3.14",
+			"C_PATH" : "@rezonit_10.schematic1(sch_1):ins1161@\\stm__mcu\\.\\stm32l471vet-1.normal\\(chips):NRST",
+			"Logical" : "NETP",
+			"Physical" : null
+		},
+		{
+			"Name" : "U3.67",
+			"C_PATH" : "@rezonit_10.schematic1(sch_1):ins1262@\\stm__mcu\\.\\stm32l471vet-2.normal\\(chips):PA8",
+			"Logical" : "NET.TP",
+			"Physical" : null
+		},
+		{
+			"Name" : "U3.72",
+			"C_PATH" : "@rezonit_10.schematic1(sch_1):ins1262@\\stm__mcu\\.\\stm32l471vet-2.normal\\(chips):PA13",
+			"Logical" : "NET.TP",
+			"Physical" : null
+		},
+		{
+			"Name" : "U3.68",
+			"C_PATH" : "@rezonit_10.schematic1(sch_1):ins1262@\\stm__mcu\\.\\stm32l471vet-2.normal\\(chips):PA9",
+			"Logical" : "NET.TN",
+			"Physical" : null
+		},
+		{
+			"Name" : "U3.71",
+			"C_PATH" : "@rezonit_10.schematic1(sch_1):ins1262@\\stm__mcu\\.\\stm32l471vet-2.normal\\(chips):PA12",
+			"Logical" : "NET.TN",
+			"Physical" : null
+		},
+		{
+			"Name" : "U3.31",
+			"C_PATH" : "@rezonit_10.schematic1(sch_1):ins1262@\\stm__mcu\\.\\stm32l471vet-2.normal\\(chips):PA6",
+			"Logical" : "DPX_P",
+			"Physical" : null
+		},
+		{
+			"Name" : "U3.23",
+			"C_PATH" : "@rezonit_10.schematic1(sch_1):ins1262@\\stm__mcu\\.\\stm32l471vet-2.normal\\(chips):PA0",
+			"Logical" : "DPX_P",
+			"Physical" : null
+		},
+		{
+			"Name" : "U3.24",
+			"C_PATH" : "@rezonit_10.schematic1(sch_1):ins1262@\\stm__mcu\\.\\stm32l471vet-2.normal\\(chips):PA1",
+			"Logical" : "DPX_N",
+			"Physical" : null
+		},
+		{
+			"Name" : "U3.30",
+			"C_PATH" : "@rezonit_10.schematic1(sch_1):ins1262@\\stm__mcu\\.\\stm32l471vet-2.normal\\(chips):PA5",
+			"Logical" : "DPX_N",
+			"Physical" : null
+		}
+	]
+}

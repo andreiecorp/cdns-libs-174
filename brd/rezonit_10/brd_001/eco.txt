@@ -1,0 +1,113 @@
+|------------------------------------------------------------------------------|
+|                                 ECO   REPORT                                 |
+|                                                                    Page   1  |
+|------------------------------------------------------------------------------|
+|  w:/21h_libs174/brd/rezonit_10/brd_001/rezonit_10_001.brd                    |
+|                                                    Mon May 17 13:48:48 2021  |
+|------------------------------------------------------------------------------|
+| NET CHANGES                                                                  |
+|- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - |
+|   net  name |  type of change |    pin_id     |   x   |   y   |   to  net    |
+|- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - |
+  DPX_N        pins ADDED TO this existing net (pins not previously on any net)
+                                 U3.24                          
+                                 U3.30                          
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  DPX_P        pins ADDED TO this existing net (pins not previously on any net)
+                                 U3.23                          
+                                 U3.31                          
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  GND          pins ADDED TO this existing net (pins not previously on any net)
+                                 U3.10                          
+                                 U3.19                          
+                                 U3.20                          
+                                 U3.27                          
+                                 U3.49                          
+                                 U3.74                          
+                                 U3.99                          
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  NET.TN       pins ADDED TO this existing net (pins not previously on any net)
+                                 U3.68                          
+                                 U3.71                          
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  NET.TP       pins ADDED TO this existing net (pins not previously on any net)
+                                 U3.67                          
+                                 U3.72                          
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  NETP         pins ADDED TO this existing net (pins not previously on any net)
+                                 U3.14                          
+                                 U3.21                          
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  PWR_P3V3     pins ADDED TO this existing net (pins not previously on any net)
+                                 U3.6                           
+                                 U3.11                          
+                                 U3.28                          
+                                 U3.50                          
+                                 U3.73                          
+                                 U3.75                          
+                                 U3.100                         
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  VDDA         pins ADDED TO this existing net (pins not previously on any net)
+                                 U3.22                          
+|------------------------------------------------------------------------------|
+|                                 ECO   REPORT                                 |
+|                                                                    Page   2  |
+|------------------------------------------------------------------------------|
+|  w:/21h_libs174/brd/rezonit_10/brd_001/rezonit_10_001.brd                    |
+|                                                    Mon May 17 13:48:48 2021  |
+|------------------------------------------------------------------------------|
+| COMPONENT DEFINITION added to design                                         |
+|- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - |
+|    device type                                                               |
+|- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - |
+ STM32L471VET_STM__LQFP100_STM32L471VET_STM32L471VET6TR
+|------------------------------------------------------------------------------|
+|                                 ECO   REPORT                                 |
+|                                                                    Page   3  |
+|------------------------------------------------------------------------------|
+|  w:/21h_libs174/brd/rezonit_10/brd_001/rezonit_10_001.brd                    |
+|                                                    Mon May 17 13:48:48 2021  |
+|------------------------------------------------------------------------------|
+| COMPONENTS DELETED from design                                               |
+|- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - |
+|    ref des        |    device type      |   x   |   y                        |
+|- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - |
+ U2                  STM32L471QEI_STM__UFBGA132_STM32L471QEI_STM32L471QEI6 17.0000 17.0000
+|------------------------------------------------------------------------------|
+|                                 ECO   REPORT                                 |
+|                                                                    Page   4  |
+|------------------------------------------------------------------------------|
+|  w:/21h_libs174/brd/rezonit_10/brd_001/rezonit_10_001.brd                    |
+|                                                    Mon May 17 13:48:48 2021  |
+|------------------------------------------------------------------------------|
+| COMPONENTS ADDED to design                                                   |
+|- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - |
+|    ref des        |    device type                                           |
+|- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - |
+ U3                  STM32L471VET_STM__LQFP100_STM32L471VET_STM32L471VET6TR 
+|------------------------------------------------------------------------------|
+|                                 ECO   REPORT                                 |
+|                                                                    Page   5  |
+|------------------------------------------------------------------------------|
+|  w:/21h_libs174/brd/rezonit_10/brd_001/rezonit_10_001.brd                    |
+|                                                    Mon May 17 13:48:48 2021  |
+|------------------------------------------------------------------------------|
+| SLOT PROPERTIES added to design                                              |
+|- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - |
+|   slot_id    |   x   |   y   |   property   |             value              |
+|- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - |
+ U3.19                          PRIM_FILE      .\pstchip.dat
+ U3.40                          PRIM_FILE      .\pstchip.dat
+ U3.56                          PRIM_FILE      .\pstchip.dat
+ U3.66                          PRIM_FILE      .\pstchip.dat
+ U3.68                          PRIM_FILE      .\pstchip.dat
+ U3.96                          PRIM_FILE      .\pstchip.dat
+|------------------------------------------------------------------------------|
+|       Nets changed          :      25                                        |
+|       Comp definitions added:       1                                        |
+|       Components added      :       1                                        |
+|       Components deleted    :       1                                        |
+|       Slot property added   :       6                                        |
+|                                                                              |
+|   Total ECO changes reported:      34                                        |
+|------------------------------------------------------------------------------|
